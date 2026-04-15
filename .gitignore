@@ -1,0 +1,24 @@
+# dependencies
+node_modules/
+/.pnp
+.pnp.js
+
+# env files (쿠키/토큰 등 민감 정보 - 절대 커밋 금지)
+.env
+.env.local
+.env.*.local
+
+# next.js
+/.next/
+/out/
+
+# vercel
+.vercel
+
+# misc
+.DS_Store
+*.log
+
+# claude code
+.omc/
+CLAUDE.md
